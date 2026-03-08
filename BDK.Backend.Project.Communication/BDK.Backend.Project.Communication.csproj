@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+		<DefineConstants>DEBUG;TRACE</DefineConstants>
+		<Optimize>false</Optimize>
+		<DebugType>full</DebugType>
+		<DebugSymbols>true</DebugSymbols>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="MailKit" Version="4.7.1" />
+		<PackageReference Include="MimeKit" Version="4.7.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+    <ProjectReference Include="..\BDK.Backend.Core\BDK.Backend.Core.csproj" />
+    <ProjectReference Include="..\BDK.Backend.DataAccess\BDK.Backend.DataAccess.csproj" />
+    <ProjectReference Include="..\BDK.Backend.Entities\BDK.Backend.Entities.csproj" />
+  </ItemGroup>
+
+</Project>

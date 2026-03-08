@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style type="text/css">
+        body {
+            background-color: #fefefe;
+            color: black;
+            font-family: Arial;
+            font-size: 11pt;
+        }
+
+        th {
+            text-align: left;
+        }
+
+        h1 {
+            color: #0056b3;
+            font-size: 18pt;
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #d9534f; /* Bootstrap kırmızı tonu */
+        }
+
+        .info {
+            font-weight: bold;
+            color: #0275d8; /* Bootstrap mavi tonu */
+        }
+
+        .quantity {
+            border-radius: 10px;
+            border: 1px solid #91caff;
+            margin: 0 6px;
+            color: #0958d9;
+            padding: 3px 10px;
+            background-color: #E6F4FF;
+        }
+
+        .currentQuantity {
+            border-radius: 10px;
+            border: 1px solid #b7eb8f;
+            padding: 3px 10px;
+            margin: 0 6px;
+            color: #389e0d;
+            background-color: #F6FFED;
+        }
+
+        .minQuantity {
+            border-radius: 10px;
+            border: 1px solid #ffa39e;
+            padding: 3px 10px;
+            margin: 0 6px;
+            color: #cf1322;
+            background-color: #fff1f0;
+        }
+    </style>
+</head>
+<body>
+    <table width='100%' cellpadding='3'>
+        <tr>
+            <td>
+                <h1>Stok Bildirimi</h1>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                Merhaba,
+                <br />
+                <p>
+                    <span class="info">{{USER}}</span> kullanıcısı
+                    <span class="highlight">{{INVENTORY}}</span> ürününden miktar
+                    <span class="quantity">{{OLDQUANTITY}}</span> iken
+                    <span class="quantity">{{QUANTITY}}</span> adet tüketmiştir.
+                </p>
+                <p>
+                    Güncel miktar: <span class="currentQuantity">{{CURRENTQUANTITY}}</span>
+                </p>
+                <p>
+                    Bu ürün için asgari miktar: <span class="minQuantity">{{MINQUANTITY}}</span>
+                </p>
+                <p>
+                    <strong style="color:#c9302c">Lütfen stok seviyesini kontrol ediniz.</strong>
+                </p>
+                <br /><br />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img src="{{LOGO}}" style="margin: 0; border: 0; padding: 0; display: block;" width="200" />
+                <br />
+                <br />
+                <div style="height: 0px; border-top: 2px solid #DB9E36">&nbsp;</div>
+            </td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+        </tr>
+    </table>
+</body>
+</html>
